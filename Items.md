@@ -1,3 +1,3 @@
 Items
 
-[HOME](https://github.com/CHRONEPSES/Dragon-Heart/wiki)
+[Home](https://github.com/CHRONEPSES/Dragon-Heart/wiki)

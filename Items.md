@@ -2,6 +2,7 @@
 
   bronze_sword:   {name:'Bronze Sword',   slot:'weapon', atk:3,  desc:'+3 ATK',  price:30,  rarity:'common'},
 
+
   iron_sword:     {name:'Iron Sword',     slot:'weapon', atk:6,  desc:'+6 ATK',  price:70,  rarity:'uncommon'},
 
   steel_sword:    {name:'Steel Sword',    slot:'weapon', atk:10, desc:'+10 ATK', price:150, rarity:'rare'},
